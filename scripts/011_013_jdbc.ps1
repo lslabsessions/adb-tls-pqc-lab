@@ -6,7 +6,7 @@ JDBC connections to Oracle Autonomous Database with Java 25
 013 compares JDBC connection times for a classical group and a hybrid group.
 
 Each command starts JdbcLab.java once. SQLcl supplies the JDBC driver but stays closed
-The commands ran from the project root with $lab defined as shown in the README.
+The commands ran from the project root with $lab defined as shown in EXECUTION.md.
 The numbers below match the screenshots. The Java version check in 011a ran separately.
 
 # 011b - Original wallet settings and default Java groups
