@@ -2,7 +2,7 @@
 # with mutual authentication (mTLS). The key exchange group appears separately
 # 014a and 014b show how the issuers signed the server and client certificates
 # 014c and 014d show how the server and client signed the handshake
-# The README defines $lab. The command runs from the project root
+# The EXECUTION.md defines $lab. The command runs from the project root
 # .\scripts\014_mtls_signatures.ps1 @lab
 
 param(
