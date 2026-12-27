@@ -1,7 +1,7 @@
 # Test 017 compares two ways to connect to the same database with SQLcl and Java 25
 # The trace shows which TLS versions the client offers and what the server selects
 
-# PowerShell commands from the project root, with $lab defined in the README
+# PowerShell commands from the project root, with $lab defined in EXECUTION.md
 # .\scripts\017_sqlcl_java25.ps1 -Lab $lab -Test 017a
 # .\scripts\017_sqlcl_java25.ps1 -Lab $lab -Test 017b
 
